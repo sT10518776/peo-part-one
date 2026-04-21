@@ -1,0 +1,34 @@
+cd C:\Users\Tshamaano\Documents\NetBeansProjects\Login; "JAVA_HOME=C:\\Program Files\\Java\\jdk-21.0.10" cmd /c "\"C:\\Program Files\\NetBeans-21\\netbeans\\java\\maven\\bin\\mvn.cmd\" -Dexec.vmArgs= \"-Dexec.args=${exec.vmArgs} -classpath %classpath ${exec.mainClass} ${exec.appArgs}\" -Dexec.appArgs= -Dexec.mainClass=com.mycompany.login.login.Login \"-Dexec.executable=C:\\Program Files\\Java\\jdk-21.0.10\\bin\\java.exe\" \"-Dmaven.ext.class.path=C:\\Program Files\\NetBeans-21\\netbeans\\java\\maven-nblib\\netbeans-eventspy.jar\" --no-transfer-progress process-classes org.codehaus.mojo:exec-maven-plugin:3.1.0:exec"
+Scanning for projects...
+
+---------------------< com.mycompany.login:Login >----------------------
+Building Login 1.0-SNAPSHOT
+  from pom.xml
+--------------------------------[ jar ]---------------------------------
+
+--- resources:3.3.1:resources (default-resources) @ Login ---
+skip non existing resourceDirectory C:\Users\Tshamaano\Documents\NetBeansProjects\Login\src\main\resources
+
+--- compiler:3.11.0:compile (default-compile) @ Login ---
+Changes detected - recompiling the module! :source
+Compiling 1 source file with javac [debug target 21] to target\classes
+
+--- exec:3.1.0:exec (default-cli) @ Login ---
+ REGISTER 
+Enter Firstname: Tshamaano
+Enter Lastname: Ramatsitsi
+Enter Username: Chamy_
+Enter Password: Ndivhuwo28@
+Enter Cellphone (+27...): 278994088
+
+Username must contain '_' and be max 5 characters
+
+LOGIN
+Enter Username: Chamy_
+Enter Password: Ndivhuwo28@
+------------------------------------------------------------------------
+BUILD SUCCESS
+------------------------------------------------------------------------
+Total time:  07:19 h
+Finished at: 2026-04-21T20:26:59+02:00
+------------------------------------------------------------------------
